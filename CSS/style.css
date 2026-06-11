@@ -1,0 +1,114 @@
+ * {
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+} 
+
+.container{
+    display: flex;
+        height: 100vh;
+}
+
+.partie1,
+.partie2 {
+    flex: 1;
+    min-width: 0;
+}
+
+.partie2 {
+    height: 100vh;
+}
+
+.image {
+    height: 100%;
+}
+.partie1 {
+   background-color: #faf7f7;
+    color: rgb(97, 95, 95);
+    padding-left: 50px;
+    padding-top: 50px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+h1{
+    font-family: helvetica, sans-serif;
+    color: rgb(61, 60, 60) ;
+}
+
+p {
+    font-family: helvetica, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: lightblue;
+}
+
+button {
+    background-color: lightblue;
+    border: 1px solid rgb(150, 208, 228);
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: white;
+    width: 150px;
+}
+
+input{
+    border-top:none;
+    border-left:none;
+    border-right:none;
+    outline: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+    color:black;
+    width: 100vh;
+    max-width: 400px;
+}
+
+input:hover {
+    border-bottom: 1px solid lightblue;
+}
+
+label {
+    display: block;
+    color: rgb(129, 127, 127);
+}
+
+input::placeholder {
+    color:black;
+}
+
+.felix:focus-within label{
+    color: lightblue;
+}
+
+input:focus {
+    border-bottom: 1px solid lightblue;
+
+}
+
+input:focus::placeholder {
+    color: transparent;
+}
+
+.radio {
+    appearance: none;
+    border: 1px solid black;
+    border-radius: 0;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
